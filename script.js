@@ -40,7 +40,10 @@ autoClicker.addEventListener("click", function(){
         displayClicksAmt()
         autoClicker.innerText = "Purchase auto clicker for "+Math.round(autoClickersCost*100)/100+" clicks."
     }
-})
+     else {
+        alert("not enough clicks");
+    }
+});
 
 setInterval(function(){
     clicks+=autoClickers*0.1
