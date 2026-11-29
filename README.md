@@ -19,3 +19,7 @@
 </p>
 
 ---
+<div align="center">
+      <img width="1280" height="325"  alt="Clicker" src="https://github.com/user-attachments/assets/7deb9c93-cb0a-4d02-becc-2a67374fc582"    
+       style="border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.3);">
+</div>
