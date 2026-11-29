@@ -34,7 +34,7 @@ upgradeClicker.addEventListener('click', function(){
 
 autoClicker.addEventListener("click", function(){
     if (clicks>=autoClickersCost){
-        clicks-=multipilerCost
+        clicks-=autoClickersCost
         autoClickersCost*=1.25
         autoClickers++
         displayClicksAmt()
